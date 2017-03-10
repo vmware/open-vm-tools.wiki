@@ -4,7 +4,7 @@
 
 ### How do I install open-vm-tools?
 
-Most Linux distributions already ship open-vm-tools. Unless you have special requirements, this is the easiest way to install open-vm-tools. All distributions split the package into a system and a desktop component. The latter is only useful on syatems that have a graphical UI (gnome or kde).
+Most Linux distributions already ship open-vm-tools. Unless you have special requirements, this is the easiest way to install open-vm-tools. All distributions split the package into a system and a desktop component. The latter is only useful on systems that have a graphical UI (gnome or kde).
 
 On Ubuntu and Debian:
 ```
