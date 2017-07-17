@@ -34,6 +34,8 @@ autoreconf -i
 ./configure --without-kernel-modules
 make
 sudo make install
+sudo ldconfig
 ```
 
+By default, files will be installed to `/usr/local`, as is common with packages that use autoconf.
 
