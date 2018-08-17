@@ -6,10 +6,12 @@ You can exclude network interfaces from GuestInfo and set primary and low priori
 
 To exclude specific interfaces from GuestInfo, set the option exclude-nics to a comma separated list of network interfaces.
 
-Example
+**Example**
 
-`[guestinfo]`
-`exclude-nics=docker*,veth*`
+```
+[guestinfo]
+exclude-nics=docker*,veth*
+```
 
 The configuration will exclude all interfaces with the names matching the patterns docker* and veth* from GuestInfo.
 
@@ -17,23 +19,31 @@ The configuration will exclude all interfaces with the names matching the patter
 
 The options primary-nicsand low-priority-nics accept a list of comma separated patterns for interface names which are considered as primary or low priority network interfaces. This will cause the interface information to be put on top of the list for primary interfaces, and to the bottom for low priority interfaces.
 
-Example
+**Example**
 
-`[guestinfo]`
-`primary-nics=eth1`
+```
+[guestinfo]
+primary-nics=eth1
+```
 
 The configuration ensures that the IP address for eth1 will be sorted on top of the list of IP addresses.
 
-Example
+**Example**
 
+```
 [guestinfo]
 primary-nics=eth*
+```
+
 This configuration ensures that any address in the interfaces matching eth* is sorted on top of the list of IP addresses.
 
-Example
+**Example**
 
+```
 [guestinfo]
 low-priority-nics=eth*
+```
+
 This configuration ensures that any address in the interfaces matching eth* is sorted at the bottom of the list of IP addresses.
 
 Note:
