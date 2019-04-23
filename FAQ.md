@@ -39,3 +39,8 @@ sudo ldconfig
 
 By default, files will be installed to `/usr/local`, as is common with packages that use autoconf.
 
+## Running ##
+
+### How can I start open-vm-tools on boot? ###
+
+If you installed open-vm-tools from your OS vendor, it should come shipped with init scripts customized to your particular distribution. We do not ship our own startup scripts because each Linux distribution is different.
